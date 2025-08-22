@@ -1,0 +1,146 @@
+
+.oxanium {
+  font-family: "Oxanium", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:600;
+  font-style: normal;
+}
+
+/* shared style */
+.display{
+    display: flex;
+}
+/* header section */
+
+header{
+     max-width: 1160px;
+    margin: 0 auto;
+}
+
+ul li{
+    list-style: none;
+   
+}
+
+ul{
+    gap: 30px;
+}
+nav{
+    justify-content: space-around;
+   
+    align-items: center;
+}
+
+.btn-primary{
+    color:white ;
+    background-color:#FEA301 ;
+    font-weight:800 ;
+    border: none;
+    max-width: 200px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.span-1{
+    color: #FEA301;
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.span-2{
+    color: #01ACFD;
+    font-weight: 400;
+    font-size: 1.20rem;
+}
+
+.span-3{
+    color: #05D4DF;
+    font-weight: 400;
+    font-size: 1.20rem;
+}
+
+.span-4{
+    color: #5D58EF;
+    font-weight: 500;
+    font-size: 1.25rem;
+}
+/* banner-section */
+.banner{
+    gap:60px ;
+    margin-top:122px ;
+    align-items: center;
+}
+
+.banner-content{
+     max-width:640px ;
+}
+
+.banner-title{
+    font-weight: 700;
+    font-size: 3.9rem;
+
+}
+
+.banner-description{
+    font-weight: 400;
+    font-size: 1.25rem;
+    color:#111111 ;
+}
+
+#btn-primary{
+    background-color: black;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: white;
+    padding:20px ;
+    border-radius:8px ;
+}
+
+.empowering{
+    color:#FEA301 ;
+}
+
+.towards{
+    color:#01ACFD ;
+}
+
+
+.banner-image img{
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:576px) {
+    .navbar-title,.span-1,.span-2,.span-3,.span-4{
+        display: none;
+    }
+
+    .navigationbar{
+        max-width:390px ;
+        justify-content: space-between;
+    }
+
+    .banner{
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .banner-title{
+        max-width: 400px;
+    }
+}
