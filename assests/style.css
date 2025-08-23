@@ -1,146 +1,460 @@
-
 .oxanium {
   font-family: "Oxanium", sans-serif;
   font-optical-sizing: auto;
-  font-weight:600;
+  font-weight: 600;
   font-style: normal;
 }
 
 /* shared style */
-.display{
-    display: flex;
+.display {
+  display: flex;
 }
 /* header section */
 
-header{
-     max-width: 1160px;
-    margin: 0 auto;
+header {
+  max-width: 1160px;
+  margin: 0 auto;
 }
 
-ul li{
-    list-style: none;
-   
+ul li {
+  list-style: none;
 }
 
-ul{
-    gap: 30px;
+ul {
+  gap: 30px;
 }
-nav{
-    justify-content: space-around;
-   
-    align-items: center;
+nav {
+  justify-content: space-around;
+
+  align-items: center;
 }
 
-.btn-primary{
-    color:white ;
-    background-color:#FEA301 ;
-    font-weight:800 ;
-    border: none;
-    max-width: 200px;
-    border-radius: 10px;
-    padding: 20px;
+.btn-primary {
+  color: white;
+  background-color: #fea301;
+  font-weight: 800;
+  border: none;
+  max-width: 200px;
+  border-radius: 10px;
+  padding: 20px;
 }
 
-.span-1{
-    color: #FEA301;
-    font-weight: 700;
-    font-size: 1.25rem;
+.span-1 {
+  color: #fea301;
+  font-weight: 700;
+  font-size: 1.25rem;
 }
 
-.span-2{
-    color: #01ACFD;
-    font-weight: 400;
-    font-size: 1.20rem;
+.span-2 {
+  color: #01acfd;
+  font-weight: 400;
+  font-size: 1.2rem;
 }
 
-.span-3{
-    color: #05D4DF;
-    font-weight: 400;
-    font-size: 1.20rem;
+.span-3 {
+  color: #05d4df;
+  font-weight: 400;
+  font-size: 1.2rem;
 }
 
-.span-4{
-    color: #5D58EF;
-    font-weight: 500;
-    font-size: 1.25rem;
+.span-4 {
+  color: #5d58ef;
+  font-weight: 500;
+  font-size: 1.25rem;
 }
 /* banner-section */
-.banner{
-    gap:60px ;
-    margin-top:122px ;
-    align-items: center;
+.banner {
+  gap: 60px;
+  margin-top: 122px;
+  align-items: center;
 }
 
-.banner-content{
-     max-width:640px ;
+.banner-content {
+  max-width: 640px;
 }
 
-.banner-title{
-    font-weight: 700;
-    font-size: 3.9rem;
+.banner-title {
+  font-weight: 700;
+  font-size: 3.9rem;
+}
+
+.banner-description {
+  font-weight: 400;
+  font-size: 1.25rem;
+  color: #111111;
+}
+
+#btn-primary {
+  background-color: black;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.empowering {
+  color: #fea301;
+}
+
+.towards {
+  color: #01acfd;
+}
+
+.banner-image img {
+  width: 100%;
+}
+/* main-section */
+
+main{
+    background-image: url(/assets/bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+ 
+}
+
+.our-classes {
+  gap: 30px;
+  margin-top: 140px;
+}
+
+.curriculum {
+  max-width: 1160px;
+  margin: 0 auto;
+  margin-top: 60px;
+}
+
+.curriculum-title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+.kinder-1 {
+  box-shadow: 0px 0px 28.3px 0.94px #def5ff;
+  padding: 15px;
+  text-align: center;
+  max-width: 365px;
+  background: linear-gradient(to top right #def5ff);
+  height: 375px;
+  border-radius: 10px;
+}
+
+.kinder-title {
+  font-weight: 700;
+  font-size: 1.5rem;
+  max-width: 210px;
+  margin: 0 auto;
+  margin-top: 32px;
+}
+
+.kinder-description {
+  font-weight: 500;
+  max-width: 286px;
+  margin-top: 33px;
+}
+
+.kinder-btn {
+  background-color: white;
+  color: #64c8ff;
+  font-weight: 700;
+  border: none;
+}
+
+.kinder-2 {
+  padding: 15px;
+  text-align: center;
+  max-width: 365px;
+  height: 375px;
+  box-shadow: 0px 0px 28.3px 0.94px #def5ff;
+  background: linear-gradient(to top #fff4dc);
+  border-radius: 10px;
+}
+
+.element-btn {
+  color: #f0aa00;
+  border: none;
+  background-color: white;
+  font-weight: 700;
+}
+
+.kinder-3 {
+  padding: 15px;
+  text-align: center;
+  max-width: 365px;
+  height: 375px;
+  box-shadow: 0px 0px 28.3px 0.94px #def5ff;
+  background: linear-gradient(to top #fff4dc);
+  border-radius: 10px;
+}
+
+.middle-btn {
+  background-color: white;
+  font-weight: 700;
+  color: #8700ff;
+  border: none;
+}
+
+
+.stories{
+
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+  margin-top: 90px;
 
 }
 
-.banner-description{
-    font-weight: 400;
-    font-size: 1.25rem;
-    color:#111111 ;
+.fun-toddler-2 img{
+  width: 100%;
 }
 
-#btn-primary{
-    background-color: black;
-    font-weight: 700;
-    font-size: 1.25rem;
-    color: white;
-    padding:20px ;
-    border-radius:8px ;
+.first{
+  background-color:#3CD8E8 ;
+  color: white;
+  padding: 10px;
+  border-radius: 15px;
+  border: none;
+  font-weight: 700;
+  position: relative;
+  bottom: 20px;
+  left: 10px;
 }
 
-.empowering{
-    color:#FEA301 ;
+.fun-toddler{
+  background-color: whitesmoke;
 }
 
-.towards{
-    color:#01ACFD ;
+.fun-toddler-title{
+  padding: 20px;
+}
+.fun-toddler-description{
+  padding: 20px;
+}
+
+.fun-toddler-2{
+  max-width: 600px;
+}
+
+.garden{
+  max-width: 290px;
+  background-color: whitesmoke;
+  margin-bottom: 50px;
+  border-radius: 15px;
+}
+
+.garden-btn{
+  background-color:#95B226 ;
+  color: white;
+  padding: 10px;
+  font-weight: 700;
+  border: none;
+  border-radius: 15px;
+  position: relative;
+  left: 50px;
+  bottom: 15px;
+}
+
+.fun-toddler-title-2{
+  max-width: 215px;
+  padding: 20px;
+}
+
+.spider{
+  background-color: whitesmoke;
+  max-width: 290px;
+  border-radius: 15px;
+}
+
+.fun-toddler-title-3{
+  max-width: 215px;
+  padding: 20px;
+}
+
+.spider-btn{
+  background-color:#95B226 ;
+  padding: 10px;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 15px;
+   position: relative;
+  left: 50px;
+  bottom: 15px;
+
+}
+
+.barcelone{
+  background-color: whitesmoke;
+  max-width: 290px;
+  border-radius: 15px;
+   margin-bottom: 50px;
+}
+
+.fun-toddler-title-4{
+    max-width: 215px;
+  padding: 20px;
+}
+
+.barcelona-btn{
+  background-color: #5D58F0;
+    padding: 10px;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 15px;
+   position: relative;
+  left: 50px;
+  bottom: 15px;
+}
+
+.studying{
+    background-color: whitesmoke;
+  max-width: 290px;
+  border-radius: 15px;
+}
+
+.fun-toddler-title-5{
+   max-width: 215px;
+  padding: 20px;
+}
+
+.studying-btn{
+   background-color:#95B226 ;
+  color: white;
+  padding: 10px;
+  font-weight: 700;
+  border: none;
+  border-radius: 15px;
+  position: relative;
+  left: 50px;
+  bottom: 15px;
+}
+
+.story-title{
+  text-align: center;
+  margin-top: 400px;
+
+}
+
+.main-button{
+  max-width: 197px;
+  margin: 0 auto;
+  align-items: center;
+  background-color: black;
+  color: white;
+  font-weight: 700;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  left: 300px;
+  top:50px ;
 }
 
 
-.banner-image img{
+
+
+
+
+
+
+
+
+@media screen and (max-width: 576px) {
+  .navbar-title,
+  .span-1,
+  .span-2,
+  .span-3,
+  .span-4 {
+    display: none;
+  }
+
+  .navigationbar {
+    max-width: 390px;
+    justify-content: space-between;
+  }
+
+  .banner {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .banner-title {
+    max-width: 400px;
+  }
+
+  .our-classes{
+    flex-direction: column;
+  }
+
+  .fun-toddler{
+    display: none;
+  }
+
+  .stories{
+    grid-template-columns: repeat(2,1fr);
+    max-width: 358px;
+
+  }
+
+  .fun-toddler-2 img{
     width: 100%;
+  }
+
+  .garden-btn{
+  background-color:#95B226 ;
+  color: white;
+  padding: 10px;
+  font-weight: 700;
+  border: none;
+  border-radius: 15px;
+  position: relative;
+  left: 10px;
+  bottom: 15px;
 }
 
+.barcelona-btn{
+  background-color: #5D58F0;
+    padding: 10px;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 15px;
+   position: relative;
+  left: 10px;
+  bottom: 15px;
+  
+}
 
+.spider-btn{
+    background-color:#95B226 ;
+  color: white;
+  padding: 10px;
+  font-weight: 700;
+  border: none;
+  border-radius: 15px;
+  position: relative;
+  left: 10px;
+  bottom: 15px;
+}
 
+.studying-btn{
+      background-color:#95B226 ;
+  color: white;
+  padding: 10px;
+  font-weight: 700;
+  border: none;
+  border-radius: 15px;
+  position: relative;
+  left: 20px;
+  bottom: 15px;
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-@media screen and (max-width:576px) {
-    .navbar-title,.span-1,.span-2,.span-3,.span-4{
-        display: none;
-    }
-
-    .navigationbar{
-        max-width:390px ;
-        justify-content: space-between;
-    }
-
-    .banner{
-        flex-direction: column-reverse;
-        text-align: center;
-    }
-
-    .banner-title{
-        max-width: 400px;
-    }
+.fun-toddler-title-2,.fun-toddler-title-3,.fun-toddler-title-4,.fun-toddler-title-5{
+  max-width: 127px;
+  font-weight:700 ;
+  font-size:10px ;
+}
 }
